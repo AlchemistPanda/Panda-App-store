@@ -334,6 +334,19 @@
       "packageName": "com.pandaapps.pandavideocreator",
       "releases": [
         {
+          "versionName": "1.0.19",
+          "versionCode": 20,
+          "tag": "com.pandaapps.pandavideocreator-v1.0.19-b20",
+          "apkUrl": "https://github.com/AlchemistPanda/Panda-App-store/releases/download/com.pandaapps.pandavideocreator-v1.0.19-b20/PandaVideoCreator-v1.0.19-b20-2026-12-02.apk",
+          "size": 61477168,
+          "sha256": "6996c97461615d44a75f2a23c174812263832b29058f0175c4a7bdf722cfcdc0",
+          "signerSha256": "ae234c8a18366995e0f656128c383dc7f6464f42332c913552d12bb9b3abd509",
+          "minSdk": 29,
+          "targetSdk": 36,
+          "releasedAt": "2026-12-02T16:55:36Z",
+          "notes": "Tapping a clip on the timeline no longer jumps the playhead to the start. Replaced the Previous/Next skip buttons with a Cut here button beside Play so you can split right where the cursor is, and added a translucent white highlight on selected clips."
+        },
+        {
           "versionName": "1.0.18",
           "versionCode": 19,
           "tag": "com.pandaapps.pandavideocreator-v1.0.18-b19",
@@ -345,22 +358,15 @@
           "targetSdk": 36,
           "releasedAt": "2026-11-17T15:31:32Z",
           "notes": "Added video and photo cropping with aspect-ratio lock and free cropping, plus a Background option to choose between blurred or any solid colour."
-        },
-        {
-          "versionName": "1.0.17",
-          "versionCode": 18,
-          "tag": "com.pandaapps.pandavideocreator-v1.0.17-b18",
-          "apkUrl": "https://github.com/AlchemistPanda/Panda-App-store/releases/download/com.pandaapps.pandavideocreator-v1.0.17-b18/PandaVideoCreator-v1.0.17-b18-2026-11-15.apk",
-          "size": 61417880,
-          "sha256": "d3283090ceccefcf1e9bb1049471448742af91c27043e5459a90635b26695873",
-          "signerSha256": "ae234c8a18366995e0f656128c383dc7f6464f42332c913552d12bb9b3abd509",
-          "minSdk": 29,
-          "targetSdk": 36,
-          "releasedAt": "2026-11-15T16:14:00Z",
-          "notes": "Fixed the app closing when you open a project. The preview picture shows again in the editor."
         }
       ],
       "history": [
+        {
+          "versionName": "1.0.19",
+          "versionCode": 20,
+          "releasedAt": "2026-12-02T16:55:36Z",
+          "notes": "Tapping a clip on the timeline no longer jumps the playhead to the start. Replaced the Previous/Next skip buttons with a Cut here button beside Play so you can split right where the cursor is, and added a translucent white highlight on selected clips."
+        },
         {
           "versionName": "1.0.18",
           "versionCode": 19,
@@ -471,8 +477,8 @@
         }
       ],
       "name": "Panda Video Creator",
-      "iconUrl": "https://raw.githubusercontent.com/AlchemistPanda/Panda-App-store/store/icons/com.pandaapps.pandavideocreator.png?v=19",
-      "updatedAt": "2026-11-17T15:31:32Z"
+      "iconUrl": "https://raw.githubusercontent.com/AlchemistPanda/Panda-App-store/store/icons/com.pandaapps.pandavideocreator.png?v=20",
+      "updatedAt": "2026-12-02T16:55:36Z"
     },
     {
       "packageName": "com.panda.wishlist",
@@ -678,5 +684,5 @@
       "updatedAt": "2026-11-09T15:05:51Z"
     }
   ],
-  "updatedAt": "2026-11-17T15:31:32Z"
+  "updatedAt": "2026-12-02T16:55:36Z"
 }
